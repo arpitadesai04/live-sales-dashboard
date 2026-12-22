@@ -6,3 +6,8 @@
    python setup_db.py      (deletes and recreates the tables)
    python -m streamlit run app.py
 4. In a second terminal: python simulator.py
+
+
+## Screenshot
+![Sales dashboard](Screenshot1.png)
+![Sales dashboard](Screenshot2.png)
